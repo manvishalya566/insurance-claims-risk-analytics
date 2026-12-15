@@ -1,0 +1,5 @@
+tier,policies,earned_premium,incurred_loss,claim_rate,actual_loss_ratio_pct
+Low,1263,16109571.0,9422717.0,0.131,58.491
+Medium,1262,13781987.0,10094376.0,0.151,73.243
+High,1251,11733066.0,8564220.0,0.161,72.992
+Very High,1224,5821626.0,5633578.0,0.188,96.77

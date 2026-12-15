@@ -1,0 +1,12 @@
+,auc_drop
+exposure,0.039
+prior_claims,0.0321
+age,0.0132
+sum_insured,0.0027
+vehicle_type,0.0023
+vehicle_age,0.0017
+channel,0.0012
+ncb_pct,0.0011
+annual_km,0.0007
+gender,-0.0003
+region,-0.0021
